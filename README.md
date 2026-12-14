@@ -1,4 +1,4 @@
-**# Fix ChilloutVR WASM builds on Linux
+# Fix ChilloutVR WASM builds on Linux
 
 On Linux, the ChilloutVR CCK either fails to build WASM scripts or builds modules that crash as soon as the content spawns in game. This script fixes both problems for every project you build with the CCK.
 
@@ -128,4 +128,3 @@ The script was tested on Arch Linux with Wine 11, CCK 4.0.2 and 4.0.3 Preview.2,
 It has also been confirmed working on a second machine with CCK 4.0.3 Preview.2, where an earlier version of the script couldn't find the CCK's build tools.
 
 The Flatpak Wine fallback (`flatpak-spawn --host`) hasn't been tested on a real Flatpak Unity Hub yet. If you try it, please report whether it works.
-**
